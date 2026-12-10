@@ -2,6 +2,8 @@
 
 # PinSay for Claude Code
 
+English | [العربية](README.ar.md)
+
 A Claude Code plugin that connects Claude Code to [PinSay](https://pinsay.dev). Your team leaves comments on your
 website, and Claude Code reads the ones that are ready, changes your code, commits, and marks them applied.
 
