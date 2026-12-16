@@ -1,5 +1,3 @@
-<img src="assets/icon.png" alt="PinSay" width="96" height="96">
-
 # PinSay لـ Claude Code
 
 [English](README.md) | العربية
